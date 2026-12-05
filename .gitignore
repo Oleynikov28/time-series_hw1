@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+/Online Retail.xlsx
+/online+retail.zip
+/VSE_TS_lecture_1.ipynb
+/*.docx

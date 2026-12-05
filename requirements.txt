@@ -1,0 +1,6 @@
+numpy>=1.26,<3
+pandas>=2.2,<4
+matplotlib>=3.8,<4
+openpyxl>=3.1.5,<4
+statsmodels>=0.14,<0.16
+ipykernel>=6,<8
