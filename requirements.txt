@@ -4,3 +4,5 @@ matplotlib>=3.8,<4
 openpyxl>=3.1.5,<4
 statsmodels>=0.14,<0.16
 ipykernel>=6,<8
+torch>=2.6,<3
+neuralforecast==3.4.1
